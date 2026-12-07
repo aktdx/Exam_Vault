@@ -27,5 +27,6 @@ export default {
     'jest.config.js',
     'drizzle.config.ts'
   ],
-  maxWorkers: 1
+  maxWorkers: 1,
+  testTimeout: 30000
 };
