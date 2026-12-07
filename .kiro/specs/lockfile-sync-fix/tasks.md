@@ -37,7 +37,7 @@ Tasks 1 and 2 must run on UNFIXED code before any implementation begins. Task 3.
   - Mark task complete when test is written, run, and failure is documented
   - _Requirements: 1.1_
 
-- [ ] 2. Write preservation property tests (BEFORE implementing fix)
+- [x] 2. Write preservation property tests (BEFORE implementing fix)
   - **Property 2: Preservation** - Direct Dependency Versions Unchanged
   - **IMPORTANT**: Follow observation-first methodology
   - Observe: record the exact `version` field for every direct dependency listed in `package.json` from the current `package-lock.json`
@@ -51,7 +51,7 @@ Tasks 1 and 2 must run on UNFIXED code before any implementation begins. Task 3.
 
 - [ ] 3. Fix - Regenerate package-lock.json to resolve npm ci sync error
 
-  - [ ] 3.1 Regenerate the lockfile by running npm install
+  - [-] 3.1 Regenerate the lockfile by running npm install
     - Run `npm install` in the workspace root (`c:\Users\Aamin\Desktop\App\Exam_Vault\Exam_Vault`)
     - Confirm the command exits with code 0
     - Confirm `package-lock.json` now contains entries for `@opentelemetry/api@1.10.0`, `@emnapi/core@1.11.3`, and `@emnapi/runtime@1.11.3`
