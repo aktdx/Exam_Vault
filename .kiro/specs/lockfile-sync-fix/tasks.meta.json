@@ -4,6 +4,10 @@
       "status": "passed",
       "failingExample": "• npm ci exits non-zero (ENOTEMPTY/-4051 on Windows, lockfile sync error in CI/Linux): lockfile out of sync with package.json\\n• package-lock.json missing node_modules/@opentelemetry/api (need @opentelemetry/api@1.10.0)\\n• package-lock.json missing node_modules/@emnapi/core (need @emnapi/core@1.11.3)\\n• package-lock.json missing node_modules/@emnapi/runtime (need @emnapi/runtime@1.11.3)\\nAll three counterexamples confirm the bug condition holds on the unfixed lockfile.",
       "lastRunTimestamp": 1794347554733
+    },
+    "2. Write preservation property tests (BEFORE implementing fix)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795353161226
     }
   },
   "executionHistory": {
@@ -34,6 +38,16 @@
         "executionId": "dc2ca205-ca94-47ca-a58c-be2d10e19bd6",
         "chatSessionId": "sess_82227639-40a9-41f5-a3c3-fd07d645ef80",
         "timestamp": 1794347567352
+      },
+      {
+        "executionId": "1b6f1fcc-dc54-4356-8747-bc4091f1e28f",
+        "chatSessionId": "sess_82227639-40a9-41f5-a3c3-fd07d645ef80",
+        "timestamp": 1795353038942
+      },
+      {
+        "executionId": "1b6f1fcc-dc54-4356-8747-bc4091f1e28f",
+        "chatSessionId": "sess_82227639-40a9-41f5-a3c3-fd07d645ef80",
+        "timestamp": 1795353177973
       }
     ],
     "3.1 Regenerate the lockfile by running npm install": [
@@ -41,6 +55,11 @@
         "executionId": "dc2ca205-ca94-47ca-a58c-be2d10e19bd6",
         "chatSessionId": "sess_82227639-40a9-41f5-a3c3-fd07d645ef80",
         "timestamp": 1794346981523
+      },
+      {
+        "executionId": "1b6f1fcc-dc54-4356-8747-bc4091f1e28f",
+        "chatSessionId": "sess_82227639-40a9-41f5-a3c3-fd07d645ef80",
+        "timestamp": 1795353182733
       }
     ],
     "3.2 Verify bug condition exploration test now passes": [

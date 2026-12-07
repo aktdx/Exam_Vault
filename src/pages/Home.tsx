@@ -56,7 +56,7 @@ export function Home() {
         </div>
         <div className="relative z-50 w-full md:w-2/3 mb-8 md:mb-0">
           <h1 className="text-4xl md:text-5xl font-black text-white leading-tight mb-4 tracking-tight">
-            Find MMIT question papers <br className="hidden md:block" />
+            Find College question papers <br className="hidden md:block" />
             <span className="text-indigo-200">in just 3 clicks.</span>
           </h1>
           <p className="text-indigo-100 mb-6 text-lg max-w-lg">
